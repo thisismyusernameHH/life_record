@@ -1,0 +1,19 @@
+<lint-module
+    format="1"
+    dir="/Users/huan.tian/Desktop/record-app/app"
+    name=":app"
+    type="APP"
+    maven="LifeRecord:app:"
+    agpVersion="8.1.4"
+    buildFolder="build"
+    bootClassPath="/Users/huan.tian/Library/Android/sdk/platforms/android-34/android.jar:/Users/huan.tian/Library/Android/sdk/build-tools/33.0.1/core-lambda-stubs.jar"
+    javaSourceLevel="1.8"
+    compileTarget="android-34"
+    neverShrinking="true">
+  <lintOptions
+      abortOnError="true"
+      absolutePaths="true"
+      checkReleaseBuilds="true"
+      explainIssues="true"/>
+  <variant name="debug"/>
+</lint-module>
